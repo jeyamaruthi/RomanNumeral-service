@@ -2,6 +2,10 @@
 HTTP service that converts integers into Roman numerals.
 Implemented as a production-style backend API with validation, testing, and extensibility.
 
+## Roman Numeral Specification
+Roman numeral rules are based on the standard specification described on Wikipedia:
+https://en.wikipedia.org/wiki/Roman_numerals
+
 ## Endpoint
 #### Single conversion
 
